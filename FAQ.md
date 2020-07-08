@@ -1,4 +1,5 @@
-#####Q：When the software is running, the status bar shows the VPN icon, does the software provide VPN service?
+
+##### Q：When the software is running, the status bar shows the VPN icon, does the software provide VPN service?
 
 A: No, this software uses a network extension API to capture traffic over a VPN and does not provide any VPN services
 
